@@ -104,6 +104,9 @@
     },
     "grunt-stylelint": {
       "stylelint": ">=18.1.0"
+    },
+    "fs-utils": {
+      "graceful-fs": "^4.2.11"
     }
   }
 }
