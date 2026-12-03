@@ -66,6 +66,7 @@ module.exports = {
 				"no-irregular-whitespace": null,
 
 				// Suppress stylelint-config-standard errors
+				"at-charset-rule-no-invalid": null, // Concatenated output places @charset after banner comments
 				"at-rule-empty-line-before": null,
 				"at-rule-no-vendor-prefix": null,
 				"color-hex-length": null,
@@ -98,6 +99,7 @@ module.exports = {
 						"camelCaseSvgKeywords": true
 					}
 				],
+				"value-no-invalid": null, // Bootstrap 3 uses legacy IE syntax: filter: alpha(opacity=X)
 				"value-no-vendor-prefix": null
 			}
 		},
