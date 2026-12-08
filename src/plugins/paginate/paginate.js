@@ -256,9 +256,22 @@ $document.on( "click", "." + pagerClass + " button", function()  {
 		updateItems( elm );
 		goToPage( elm );
 
-		$( elm ).trigger( "setfocus.wb" );
-		if ( elm.getBoundingClientRect().top < 0 ) {
-			elm.scrollIntoView( { behavior: "smooth" }, true );
+		// If section is defined, focus/scroll to the section instead of the element wrapper
+		const resultsElm = ( !elm.matches( "table" ) && elm.pgSettings.section && elm.querySelector( elm.pgSettings.section ) ) || elm;
+
+		// Add a tabindex (if there's not already one) to the element
+		// so it can be focused on
+		if ( !resultsElm.hasAttribute( "tabindex" ) ) {
+			resultsElm.setAttribute( "tabindex", "-1" );
+		}
+
+		// Move focus to the results (for keyboard/SR users) without
+		// using the default browser scrolling
+		resultsElm.focus( { preventScroll: true } );
+
+		// Scroll to top of results if not already in view
+		if ( resultsElm.getBoundingClientRect().top < 0 ) {
+			resultsElm.scrollIntoView( { behavior: "smooth" } );
 		}
 	}
 
