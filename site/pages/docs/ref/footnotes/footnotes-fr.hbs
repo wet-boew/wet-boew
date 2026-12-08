@@ -6,7 +6,7 @@
 	"categoryfile": "plugins",
 	"description": "Une méthode cohérente et facile d’accès pour répertorier les notes de bas de page.",
 	"altLangPrefix": "footnotes",
-	"dateModified": "2016-06-10"
+	"dateModified": "2026-12-08"
 }
 ---
 <span class="wb-prettify all-pre hide"></span>
@@ -16,24 +16,20 @@
 	<p>Ce plugiciel permet aux développeurs d’intégrer facilement des notes de bas de page dans leurs pages Web et facilite la conformité à WCAG 2.0 lors de l’intégration de ces notes de bas de page.</p>
 </section>
 
-<div lang="en">
 <section>
-	<p><strong>Needs translation</strong></p>
-	<h2>Use when</h2>
+	<h2>Quand utiliser</h2>
 	<ul>
-		<li>The end of a page's content contains a footnotes section.</li>
+		<li>La fin du contenu d’une page contient une section de notes de bas de page.</li>
 	</ul>
 </section>
 
 <section>
-	<p><strong>Needs translation</strong></p>
-	<h2>Do not use when</h2>
+	<h2>Quand ne pas utiliser</h2>
 	<ul>
-		<li>A page's content contains multiple footnotes sections (e.g. table notes... scenarios where table-specific footnotes directly follow every table).</li>
-		<li>A page is entirely dedicated to footnotes</li>
+		<li>Le contenu d’une page contient plusieurs sections de notes de bas de page (p. ex. des notes de tableau… des scénarios où des notes de bas de page propres à un tableau suivent directement chaque tableau).</li>
+		<li>Une page est entièrement consacrée aux notes de bas de page.</li>
 	</ul>
 </section>
-</div>
 
 <section>
 	<h2>Exemples</h2>
@@ -41,35 +37,36 @@
 		<li><a href="../../../demos/footnotes/footnotes-en.html">Exemples anglais</a></li>
 		<li><a href="../../../demos/footnotes/footnotes-fr.html">Exemples français</a></li>
 	</ul>
-	<div lang="en">
-		<h2>Evaluation and report</h2>
-		<ul>
-			<li>Accessibility pre-assessment #1
-				<ul>
-					<li><a href="../../../demos/footnotes/reports/a11y-1-en.html" hreflang="en"><span class="wb-inv">Pre-assessment #1</span> English report</a></li>
-					<li><a href="../../../demos/footnotes/reports/a11y-1-fr.html" hreflang="fr"><span class="wb-inv">Pre-assessment #1</span> French report</a></li>
-				</ul>
-			</li>
-			<li>Accessibility assessment #1
-				<ul>
-					<li><a href="../../../demos/footnotes/reports/a11y-2-en.html" hreflang="en"><span class="wb-inv">Assessment #1</span> English report</a></li>
-					<li><a href="../../../demos/footnotes/reports/a11y-2-fr.html" hreflang="fr"><span class="wb-inv">Assessment #1</span> French report</a></li>
-				</ul>
-			</li>
-		</ul>
-	</div>
+	<h2>Évaluation et rapport</h2>
+	<ul>
+		<li>Pré-évaluation de l'accessibilité #1
+			<ul>
+				<li><a href="../../../demos/footnotes/reports/a11y-1-en.html" hreflang="en"><span class="wb-inv">Pré-évaluation #1 - </span>Rapport en anglais</a></li>
+				<li><a href="../../../demos/footnotes/reports/a11y-1-fr.html" hreflang="fr"><span class="wb-inv">Pré-évaluation #1 - </span>Rapport français</a></li>
+			</ul>
+		</li>
+		<li>Évaluation de l'accessibilité #1
+			<ul>
+				<li><a href="../../../demos/footnotes/reports/a11y-2-en.html" hreflang="en"><span class="wb-inv">Évaluation #1 - </span>Rapport en anglais</a></li>
+				<li><a href="../../../demos/footnotes/reports/a11y-2-fr.html" hreflang="fr"><span class="wb-inv">Évaluation #1 - </span>Rapport français</a></li>
+			</ul>
+		</li>
+		<li>Évaluation de l'accessibilité #3
+			<ul>
+				<li><a href="../../../demos/footnotes/reports/a11y-3-en.html" hreflang="en"><span class="wb-inv">Évaluation #3 - </span>Rapport en anglais</a></li>
+				<li><a href="../../../demos/footnotes/reports/a11y-3-fr.html" hreflang="fr"><span class="wb-inv">Évaluation #3 - </span>Rapport français</a></li>
+			</ul>
+		</li>
+	</ul>
 </section>
 
 <section>
-	<div lang="en">
-	<h2>How to implement</h2>
+	<h2>Comment implémenter</h2>
 	<section>
-		<p><strong>Needs translation</strong></p>
-		<h3>Footnote Indicators</h3>
-		<p>Footnotes are generally denoted by numbers, but may also be represented by other kinds of indicators, such as single letters or symbols.</p>
-		<p>The numbers used throughout this documentation's footnote examples (including numbers within IDs) can be safely substituted with alternate kinds of indicators.</p>
+		<h3>Indicateurs de notes de bas de page</h3>
+		<p>Les notes de bas de page sont généralement désignées par des chiffres, mais elles peuvent aussi être représentées par d’autres types d’indicateurs, comme des lettres ou des symboles.</p>
+		<p>Les chiffres utilisés dans les exemples de notes de bas de page de cette documentation (y compris les chiffres contenus dans les attributs ID) peuvent être remplacés sans problème par d’autres types d’indicateurs.</p>
 	</section>
-	</div>
 
 	<section>
 		<h3>Lien vers les notes de bas de page</h3>
@@ -90,21 +87,18 @@
 		<p><strong>Remarque&#160;:</strong> Les attributs ID des liens vers une note de bas de page multiréférentielle devraient contenir un trait d'union et un numéro placée juste après l’indicateur (par exemple&#160;: <code>id="fn2-1-rf"</code>, <code>id="fn2-2-rf"</code>, <code>id="fn2-3-rf"</code>, etc.) afin de pouvoir faire, à l’aide d’un programme, la distinction entre les liens de référence.</p>
 	</section>
 
-	<div lang="en">
 	<section>
-		<p><strong>Needs translation</strong></p>
-		<h4>Link to Multiple Footnotes</h4>
-		<p>Use the following code as a basis to consecutively link to multiple footnotes.</p>
+		<h4>Lien vers plusieurs notes de bas de page</h4>
+		<p>Utiliser le code suivant comme point de départ pour créer des liens consécutifs vers plusieurs notes de bas de page.</p>
 		<pre><code>&lt;sup id="fn2-rf"&gt;&lt;a class="fn-lnk" href="#fn2"&gt;&lt;span class="wb-inv"&gt;Note de bas de page &lt;/span&gt;2&lt;/a&gt;&lt;/sup&gt;&#160;&lt;sup id="fn3-rf"&gt;&lt;a class="fn-lnk" href="#fn3"&gt;&lt;span class="wb-inv"&gt;Note de bas de page &lt;/span&gt;3&lt;/a&gt;&lt;/sup&gt;</code></pre>
 
-		<p><strong>Note:</strong> Non-breaking spaces (i.e. <code>&amp;#160;</code>) should be used to separate each link.</p>
+		<p><strong>Remarque&#160;:</strong> Des espaces insécables (c.-à-d. <code>&amp;#160;</code>) devraient être utilisées pour séparer chaque lien.</p>
 	</section>
-	</div>
 
 	<section>
 		<h3>Section des notes de bas de page</h3>
 		<p>Cette section explique comment créer une section réservée aux notes de bas de page.</p>
-		<p>Utiliser le code suivant pour créer la section:</p>
+		<p>Utiliser le code suivant pour créer la section&#160;:</p>
 		<pre><code>&lt;aside class="wb-fnote" role="note"&gt;
 	&lt;h2 id="fn"&gt;Notes de bas de page&lt;/h2&gt;
 	&lt;dl&gt;
@@ -131,7 +125,7 @@
 		<section>
 			<h4>Note de bas de page multiréférentielle</h4>
 			<p>Il s’agit d’une note de bas de page mentionnée deux fois ou plus dans une page donnée. Par défaut, son lien retour devrait indiquer (et identifier explicitement) le premier renvoi à la note de bas de page. Si la prise en charge de JavaScript est disponible, un plugiciel d’appui supprimera automatiquement l’identificateur explicite dans le texte du lien retour, en plus de gérer la destination du lien retour lorsque l’accès à la note de bas de page se fait par une référence différente à partir du contenu.</p>
-			<p>Utiliser le code suivant pour créer une note de bas de page qui peut être mentionnée par plusieurs éléments du contenu:</p>
+			<p>Utiliser le code suivant pour créer une note de bas de page qui peut être mentionnée par plusieurs éléments du contenu&#160;:</p>
 			<pre><code>&lt;dt&gt;Note de bas de page 2&lt;/dt&gt;
 &lt;dd id="fn2"&gt;
 	&lt;p&gt;Exemple de note de bas de page qui comporte de nombreux liens.&lt;/p&gt;
@@ -162,28 +156,26 @@
 	</section>
 </section>
 
-<div lang="en">
 <section>
-	<p><strong>Needs translation</strong></p>
-	<h2>Events</h2>
+	<h2>Événements</h2>
 	<table class="table">
 		<thead>
 			<tr>
-				<th>Event</th>
-				<th>Trigger</th>
-				<th>What it does</th>
+				<th>Événement</th>
+				<th>Déclencheur</th>
+				<th>Ce qu’il fait</th>
 			</tr>
 		</thead>
 		<tbody>
 			<tr>
 				<td><code>wb-init.wb-fnote</code></td>
-				<td>Triggered manually (e.g., <code>$( ".wb-fnote" ).trigger( "wb-init.wb-fnote" );</code>).</td>
-				<td>Used to manually initialize the Footnotes plugin. <strong>Note:</strong> The Footnotes plugin will be initialized automatically unless the required markup is added after the page has already loaded.</td>
+				<td>Déclenché manuellement (p. ex. <code>$( ".wb-fnote" ).trigger( "wb-init.wb-fnote" );</code>).</td>
+				<td>Utilisé pour initialiser manuellement le plugiciel de notes de bas de page. <strong>Remarque&#160;:</strong> Le plugiciel de notes de bas de page sera initialisé automatiquement, sauf si le balisage requis est ajouté après le chargement de la page.</td>
 			</tr>
 			<tr>
 				<td><code>wb-ready.wb-fnote</code> (v4.0.5+)</td>
-				<td>Triggered automatically after the Footnotes plugin initializes.</td>
-				<td>Used to identify where the Footnotes plugin was initialized (target of the event).
+				<td>Déclenché automatiquement après l’initialisation du plugiciel de notes de bas de page.</td>
+				<td>Utilisé pour déterminer où le plugiciel de notes de bas de page a été initialisé (cible de l’événement).
 					<pre><code>$( document ).on( "wb-ready.wb-fnote", ".wb-fnote", function( event ) {
 });</code></pre>
 					<pre><code>$( ".wb-fnote" ).on( "wb-ready.wb-fnote", function( event ) {
@@ -192,8 +184,8 @@
 			</tr>
 			<tr>
 				<td><code>wb-ready.wb</code> (v4.0.5+)</td>
-				<td>Triggered automatically when WET has finished loading and executing.</td>
-				<td>Used to identify when all WET plugins and polyfills have finished loading and executing.
+				<td>Déclenché automatiquement lorsque la BOEW a terminé son chargement et son exécution.</td>
+				<td>Utilisé pour déterminer le moment où tous les plugiciels et les polyfills de la BOEW ont terminé leur chargement et leur exécution.
 					<pre><code>$( document ).on( "wb-ready.wb", function( event ) {
 });</code></pre>
 				</td>
@@ -203,7 +195,6 @@
 </section>
 
 <section>
-	<h2>Source code</h2>
-	<p><a href="https://github.com/wet-boew/wet-boew/tree/master/src/plugins/footnotes">Footnotes plugin source code on GitHub</a></p>
+	<h2>Code source</h2>
+	<p><a href="https://github.com/wet-boew/wet-boew/tree/master/src/plugins/footnotes">Code source du plugiciel de notes de bas de page sur GitHub</a></p>
 </section>
-</div>
