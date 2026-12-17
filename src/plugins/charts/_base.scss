@@ -7,4 +7,33 @@ figure .pieLabel {
 	border: solid #000 1px;
 	color: #000;
 	padding: 1px;
+	position: relative;
+}
+
+@media (max-width: 680px ) {
+	table {
+		display: block;
+		overflow-x: auto;
+		white-space: nowrap;
+	}
+
+	.flot-base, .flot-overlay {
+		aspect-ratio: auto 652 / 250;
+		position: relative;
+		width: 100% !important;
+	}
+
+	figure, details {
+		margin: auto;
+		overflow: hidden;
+		position: relative;
+	}
+
+	figure {
+		div {
+			margin: auto;
+			position: relative;
+			width: 100% !important;
+		}
+	}
 }
