@@ -1,0 +1,836 @@
+{
+"@context": "https://wet-boew.github.io/vocab/context/2023/assessment-report-en.json-ld",
+"@type": [
+    "earl:Assertion",
+    "acr:AssessmentReport"
+],
+"earl:subject": {
+    "@id": "_:subject",
+    "dct:references": "https://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-en.html",
+    "@type": [
+    "earl:TestSubject",
+    "schema:WebPage"
+    ],
+    "dct:description": "This assessment covers only the Multimedia Player plugin, including both the video and audio-only examples. It does not include the accessibility of the content outside the elements with the class wb-mltmd."
+},
+"earl:assertedBy": {
+    "foaf:name": "Service Canada, Principal Publisher",
+    "@type": [
+    "earl:Assertor",
+    "foaf:Organization"
+    ],
+    "earl:mainAssertor": {
+    "foaf:name": "Tristan Dasilva",
+    "foaf:homepage": "https://github.com/tristandasilva",
+    "@type": [
+        "earl:Assertor",
+        "foaf:Person"
+    ]
+    }
+},
+"dct:date": "2026-12-21",
+"dct:title": "Accessibility Assessment: Multimedia Player",
+"dct:description": "Evaluation of all WCAG 2.2 SC at level AA and section 12 of EN 301 549:2021.",
+"acr:standard": "https://www.w3.org/TR/WCAG22",
+"acr:conformanceOption": "act:standard/profiles/wcag#levelAA",
+"earl:result": [
+    {
+    "earl:test": "WCAG21:non-text-content",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "All audio and video elements have a title attribute with alternative text related to the content, which technically passes this SC. Note that using an aria-label or aria-labelledby would potentially enhance the accessibility of the plugin.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:audio-only-and-video-only-prerecorded",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:failed",
+    "dct:description": "The \"Audio-only\" working example does not have a transcript for the audio content. Although the audio is just instrumental music, there should at least be a transcript stating that.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:captions-prerecorded",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:audio-description-or-media-alternative-prerecorded",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:captions-live",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:audio-description-prerecorded",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "All important visual information is covered by the soundtrack (e.g. the narrator speaking in the video).",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:info-and-relationships",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:meaningful-sequence",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:sensory-characteristics",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:orientation",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:identify-input-purpose",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:use-of-color",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:audio-control",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "The audio does not play automatically, so this SC would be inapplicable.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:contrast-minimum",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:automatic",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:resize-text",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:image-of-text",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:reflow",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:non-text-contrast",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:text-spacing",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:automatic",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:content-on-hover-or-focus",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:keyboard",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:no-keyboard-trap",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:character-key-shortcuts",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:timing-adjustable",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:pause-stop-hide",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:three-flashes-or-below-threshold",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:bypass-blocks",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:page-titled",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:focus-order",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:link-purpose-in-context",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:multiple-ways",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:headings-and-labels",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:focus-visible",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:focus-not-obscured-minimum",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:pointer-gestures",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:pointer-cancellation",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "While the progress bar for the video or audio is not draggable, the volume slider is. This would be considered a single pointer action. It cannot be aborted during the action, but it can be dragged to the original volume which can be considered as \"undoing\" the action, therefore this SC passes.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:label-in-name",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:motion-actuation",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:dragging-movements",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:target-size-minimum",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:language-of-page",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:language-of-parts",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "On the French Youtube reference page, there's an English link \"Transcript\" but it seems to be a one-off typo rather than an issue with the plugin itself. Other than that, there is no content in a language different from the main language, so this SC would be inapplicable.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:on-focus",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:on-input",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:consistent-navigation",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:consistent-identification",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:consistent-help",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:error-identification",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:labels-or-instructions",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:error-suggestion",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:error-prevention-legal-financial-data",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:redundant-entry",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG22:accessible-authentication-minimum",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:name-role-value",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:failed",
+    "dct:description": "When testing with a screen reader, some of the player control buttons don't correctly announce their function/state. For example, when focusing on the play/pause button, the screen reader announces the title of the video, and when focusing on the volume button it announces the title of the video followed by \"toggle button\" rather than the function of the control.",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "WCAG21:status-messages",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:inapplicable",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:unknownMode",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "act:standard/requirements/en301549#c12-1-1-accessibility-compatibility-features",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    },
+    {
+    "earl:test": "act:standard/requirements/en301549#c12-1-2-accessible-documentation",
+    "earl:subject": "_:subject",
+    "earl:outcome": "earl:passed",
+    "dct:description": "",
+    "dct:modified": null,
+    "acr:severity": "acr:noSeverity",
+    "acr:relevancy": "wbv:acr#noRelevancy",
+    "earl:mode": "earl:manual",
+    "@type": [
+        "earl:TestResult",
+        "earl:Assertion"
+    ]
+    }
+]
+}
