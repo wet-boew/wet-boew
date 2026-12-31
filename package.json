@@ -81,7 +81,7 @@
     "grunt-i18n-csv": "^0.1.0",
     "grunt-jsonlint": "^3.0.0",
     "grunt-lintspaces": "^2.0.0",
-    "grunt-markdownlint": "^3.1.6",
+    "grunt-markdownlint": "^5.0.1",
     "grunt-sass": "^4.0.0",
     "grunt-spritesmith": "^6.10.0",
     "grunt-sri": "^0.2.0",
